@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fc-squad-updater"
+version = "0.1.0"
+description = "Desktop utility for downloading and applying FC squad updates offline."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11,<3.15"
+authors = [
+    { name = "Tomasz Bednarek" },
+]
+dependencies = [
+    "PyQt6>=6.7",
+    "requests>=2.32",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.0",
+]
+build = [
+    "pyinstaller>=6.16",
+]
+dev = [
+    "fc-squad-updater[test,build]",
+    "ruff>=0.8",
+]
+
+[project.gui-scripts]
+fc-squad-updater = "frontend:main"
+
+[project.urls]
+Repository = "https://github.com/tbednarek4/fc-squad-updater"
+
+[tool.setuptools]
+py-modules = ["backend", "frontend"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+
+[tool.ruff]
+line-length = 100
