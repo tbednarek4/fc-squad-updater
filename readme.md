@@ -73,4 +73,4 @@ The compiled executable will be placed in `dist\FC Squad Updater.exe`.
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the AGPLv3 License.
