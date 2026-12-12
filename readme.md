@@ -1,6 +1,6 @@
 # FC Squad Updater
 
-A lightweight, unofficial desktop utility for downloading, decompressing, and applying the latest FC27 squad updates to Switch `DATA` save files offline.
+A lightweight, unofficial desktop utility for downloading, decompressing, and applying the latest EA Sports FC 27 squad updates to Nintendo Switch 1 `DATA` save files offline.
 
 ## Features
 
